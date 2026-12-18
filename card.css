@@ -1,0 +1,17 @@
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.box {
+    background-color: white;
+    height: 400px;
+    width: 300px;
+    box-shadow: 2px 2px 3px;
+    border-radius: 5px;
+}
+.box img{
+    object-fit: cover;
+    width: 100%;
+}
